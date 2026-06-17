@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>VOID SPACE</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#050816;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* Fundo estrelado */
+
+body::before{
+    content:"";
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:
+    radial-gradient(white 1px, transparent 1px),
+    radial-gradient(white 1px, transparent 1px);
+    
+    background-size:50px 50px, 90px 90px;
+    background-position:0 0, 30px 30px;
+
+    opacity:0.15;
+    z-index:-1;
+}
+
+/* Cabeçalho */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:25px 8%;
+    border-bottom:1px solid rgba(255,255,255,0.1);
+
+    backdrop-filter:blur(10px);
+}
+
+.logo{
+    font-size:35px;
+    font-weight:bold;
+    letter-spacing:5px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:35px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#4da6ff;
+}
+
+/* Área principal */
+
+.hero{
+
+    min-height:90vh;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    padding:40px;
+}
+
+.hero h1{
+
+    font-size:80px;
+    letter-spacing:10px;
+
+}
+
+.hero p{
+
+    margin-top:20px;
+    max-width:700px;
+
+    font-size:20px;
+    color:#c8c8c8;
+
+}
+
+.hero button{
+
+    margin-top:40px;
+
+    padding:15px 40px;
+
+    border:none;
+    border-radius:30px;
+
+    background:#1769ff;
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+}
+
+.hero button:hover{
+
+    transform:scale(1.05);
+
+    background:#2f80ff;
+
+}
+
+/* Áreas */
+
+.areas{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:40px;
+
+    flex-wrap:wrap;
+
+    padding:80px 8%;
+
+}
+
+.card{
+
+    width:320px;
+
+    background:rgba(255,255,255,0.05);
+
+    border:1px solid rgba(255,255,255,0.1);
+
+    border-radius:20px;
+
+    padding:35px;
+
+    text-align:center;
+
+    transition:0.4s;
+
+    cursor:pointer;
+
+    backdrop-filter:blur(15px);
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+    border:1px solid #4da6ff;
+
+    box-shadow:0 0 25px rgba(77,166,255,0.3);
+
+}
+
+.card h2{
+
+    margin-bottom:20px;
+
+    font-size:28px;
+
+}
+
+.card p{
+
+    color:#b7b7b7;
+
+    line-height:1.6;
+
+}
+
+footer{
+
+    text-align:center;
+
+    padding:40px;
+
+    color:#999;
+
+    border-top:1px solid rgba(255,255,255,0.1);
+
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="logo">
+VOID SPACE
+</div>
+
+<nav>
+
+<a href="#">Início</a>
+
+<a href="#cientistas">Cientistas</a>
+
+<a href="#matematicos">Matemáticos</a>
+
+<a href="#direitos">Direitos</a>
+
+</nav>
+
+</header>
+
+
+<section class="hero">
+
+<h1>VOID SPACE</h1>
+
+<p>
+
+Explore os mistérios do universo e descubra como cientistas, matemáticos e a sociedade colaboram para expandir os limites do conhecimento humano.
+
+</p>
+
+<a href="https://www.nasa.gov/" target="_blank">
+    <button>Explorar Agora</button>
+</a>
+
+</section>
+
+
+
+<section class="areas">
+
+<div class="card" id="cientistas">
+
+<h2>Cientistas</h2>
+
+<p>
+
+1. O Lançamento: Vencendo a Gravidade
+
+Para que um foguete consiga sair da Terra, ele utiliza a Terceira Lei de Newton: toda ação gera uma reação. A queima do combustível expulsa gases em alta velocidade para baixo, produzindo o empuxo que impulsiona o foguete para cima.
+
+A equação de Tsiolkovsky mostra a relação entre a velocidade alcançada e a quantidade de combustível utilizada:
+
+Δv=v
+e
+	​
+
+ln(
+m
+f
+	​
+
+m
+0
+	​
+
+	​
+
+)
+
+À medida que o combustível é consumido, a massa do foguete diminui e sua aceleração muda constantemente, tornando os cálculos de trajetória mais complexos.
+
+2. Entrando em Órbita
+
+Uma nave permanece em órbita quando a força gravitacional e a força centrípeta ficam em equilíbrio. Nesse caso, a nave está em uma queda livre contínua ao redor da Terra.
+
+A velocidade orbital é calculada por:
+
+v=
+r
+G⋅M
+	​
+
+	​
+
+
+Onde G é a constante gravitacional, M é a massa da Terra e r é a distância entre a nave e o centro do planeta.
+
+Para orbitar a Terra, a cápsula Friendship 7 precisou atingir cerca de 28.000 km/h.
+
+3. A Geometria da Trajetória
+
+As órbitas dos satélites e naves seguem as Leis de Kepler e podem ter forma circular ou elíptica.
+
+A equação que descreve essas trajetórias é:
+
+r(θ)=
+1+ecos(θ)
+p
+	​
+
+
+A excentricidade e determina o formato da órbita: se for zero, a órbita é circular; se estiver entre 0 e 1, ela será elíptica.
+
+4. O Retorno à Terra
+
+A reentrada na atmosfera é uma das etapas mais perigosas das missões espaciais. Um ângulo muito inclinado pode destruir a nave, enquanto um ângulo muito pequeno pode fazê-la voltar ao espaço.
+
+Para prever a trajetória, Katherine Johnson utilizou métodos matemáticos para resolver equações diferenciais, entre eles o Método de Euler:
+
+y
+n+1
+	​
+
+=y
+n
+	​
+
++h⋅f(t
+n
+	​
+
+,y
+n
+	​
+
+)
+
+Esse método aproxima a trajetória passo a passo, permitindo calcular com precisão o local de pouso da cápsula.
+
+Conclusão
+
+Os cálculos matemáticos foram fundamentais para o sucesso das missões espaciais. O trabalho de cientistas como Katherine Johnson mostrou que a matemática, a física e a engenharia são essenciais para explorar o universo e superar desafios que pareciam impossíveis.
+
+</p>
+<div class="video-box">
+
+  <video width="100%" controls>
+    <source src="WhatsApp Video 2026-06-16 at 22.03.24.mp4" type="video/mp4">
+    
+  </video>
+
+</div>
+
+</div>
+
+
+<div class="card" id="matematicos">
+
+<h2>Matemáticos</h2>
+
+<p>
+
+A matemática, a ciência e a astronomia estão ligadas desde a Antiguidade. Povos como os babilônios e os gregos utilizaram a matemática para estudar os astros e compreender o universo, contribuindo para o desenvolvimento de teorias e cálculos importantes.
+
+Diversos cientistas marcaram essa história. Eratóstenes calculou medidas da Terra e distâncias no espaço, Ptolomeu criou o modelo geocêntrico e Nicolau Copérnico revolucionou a astronomia ao propor a teoria heliocêntrica, sendo considerado o pai da astronomia moderna.
+
+A matemática é essencial para a ciência, pois permite calcular, medir e explicar fenômenos naturais. Graças a ela, foram desenvolvidas tecnologias como vacinas, internet, GPS e foguetes espaciais. Já a astronomia amplia nosso conhecimento sobre o universo e ajuda a criar tecnologias utilizadas no dia a dia.
+
+No filme "Estrelas Além do Tempo", essa importância fica evidente através das cientistas Katherine Johnson, Dorothy Vaughan e Mary Jackson. Elas superaram o racismo e a desigualdade de gênero para contribuir com cálculos e pesquisas fundamentais para o programa espacial dos Estados Unidos, tornando-se símbolos de inteligência, perseverança e inovação.
+
+
+</p>
+
+</div>
+
+
+<div class="card" id="direitos">
+
+<h2>Direitos da Sociedade</h2>
+
+<p>
+
+A realidade social brutal por trás de um filme sobre conquistas.
+
+
+Enquanto os Estados Unidos disputavam a corrida espacial, mulheres negras precisavam lutar diariamente pelo direito de serem respeitadas. 
+É interessante como o filme Estrelas Além do Tempo mostra a história de Katherine Johnson, Dorothy Vaughan e Mary Jackson, três mulheres extremamente inteligentes que enfrentaram o racismo dentro da NASA mesmo sendo essenciais para o avanço científico do país, ou seja, mesmo sendo fundamentais a cor da pele influenciava e ainda influencia a desigualdade. 
+O filme "Estrelas Além do Tempo" revela como direitos básicos, como estudar e trabalhar, nunca foram garantidos para todos, especialmente para pessoas negras, devido à segregação racial. 
+Katherine, Dorothy e Mary enfrentaram essas dificuldades e abriram caminhos para futuras gerações de mulheres negras na ciência, simbolizando resistência e coragem. Além de abordar ciência e espaço, o filme destaca a invisibilidade causada pelo preconceito e a importância da luta pela igualdade para construir uma sociedade justa, onde todos tenham as mesmas oportunidades, independentemente da cor da pele ou do gênero
+
+</p>
+
+</div>
+
+</section>
+
+
+<footer>
+
+<p>
+
+VOID SPACE © 2026
+
+</p>
+
+</footer>
+
+</body>
+</html>
